@@ -122,7 +122,7 @@
 		"format:check": "prettier --check src tests"
 	},
 	"peerDependencies": {
-		"@datamoc/mwg": "^0.53.0",
+		"@datamoc/mwg": "^0.53.0 || ^0.54.0",
 		"@huggingface/transformers": "^3.8.1",
 		"kokoro-js": "^1.2.1"
 	},
@@ -138,7 +138,7 @@
 		}
 	},
 	"devDependencies": {
-		"@datamoc/mwg": "0.53.1",
+		"@datamoc/mwg": "0.54.1",
 		"@huggingface/transformers": "^3.8.1",
 		"@types/node": "^26.6.5",
 		"esbuild": "^0.28.2",
