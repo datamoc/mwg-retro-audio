@@ -372,7 +372,7 @@ Dans l'esprit de `mwg-smoke`, `mwg-size`, `mwg-i18n`, `mwg-bench` :
 - `API_REPORT.md` / `api-surface.json` : les nouveaux contrats (`MidiSynth`, `AudioCoreHost`, type de son d'effet) doivent y figurer.
 - `examples/` : un exemple `retro-audio` (musique, effet, moteur MIDI interchangeable) avec contrôle de fumée navigateur.
 - `ROADMAP.md` : un item par ligne de la section 9, numéroté à la suite de `CLOSED.md` ; `CHANGELOG.md` à chaque livraison.
-- Version minimale du pair : le paquet déclare `@datamoc/mwg ^0.53.0` (le nom actuel depuis la version 0.45.0).
+- Version minimale du pair : le paquet déclare `@datamoc/mwg ^0.53.0 || ^0.54.0` (le nom actuel depuis la version 0.45.0).
 
 ## 9. Ordre proposé
 

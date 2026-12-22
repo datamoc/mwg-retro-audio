@@ -3,10 +3,10 @@
 Les versions suivent [SemVer](https://semver.org/lang/fr/). Tant que le numéro majeur est 0, une version mineure
 peut changer une interface.
 
-## Non publié
+## 0.7.1 - Compatibilité mwg 0.54
 
 - **Pair mwg `^0.53.0 || ^0.54.0`** : mwg 0.54 ne change pas l'API audio utilisée ici ; les tests tournent
-  désormais contre 0.54.1. À publier pour que les consommateurs puissent passer à mwg 0.54.
+  désormais contre 0.54.1.
 - **Pair de développement mwg `0.53.1`** : 0.53.1 n'ajoute que `Picture.setTone`, sans changement de
   l'API audio utilisée ici ; les tests tournent désormais contre cette version. La plage publique du pair
   reste `^0.53.0`, donc 0.7.0 accepte déjà 0.53.1 chez les consommateurs.

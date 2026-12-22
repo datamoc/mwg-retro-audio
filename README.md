@@ -110,7 +110,7 @@ chips and their clocks inside; decoding needs nothing but this package (`docs/MW
 
 ## With mwg (`@datamoc/mwg`)
 
-The optional integration targets **@datamoc/mwg 0.53.1 and later in the 0.53 series** (`@datamoc/mw_games` is its compatibility package). See [MWG usage](docs/MWG-USAGE.md) for playback choices and examples.
+The optional integration targets **@datamoc/mwg 0.53 and 0.54** (`@datamoc/mw_games` is its compatibility package). See [MWG usage](docs/MWG-USAGE.md) for playback choices and examples.
 `@datamoc/mwg-retro-audio/mwg`: `retroPlayableFactory` (a `Playable` for `Music`'s crossfades), `retroBusLoader` and
 `renderTrack` (a `LoadedTrack` with the loop region for `Channel` / `AudioBus`), and `retroStreamLoader` (BGM/BGS
 through `AudioBus` without rendering a whole buffer). It also provides `retroBlockSource` / `retroLoopRegion`

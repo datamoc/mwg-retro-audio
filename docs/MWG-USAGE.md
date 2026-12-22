@@ -1,13 +1,13 @@
 # Using retro audio with MWG
 
-This integration targets `@datamoc/mwg` **0.53.1 and later in the 0.53 series** (`^0.53.0`), the published version checked on 1 November 2026.
+This integration targets `@datamoc/mwg` **0.53 and 0.54** (`^0.53.0 || ^0.54.0`), checked against the published 0.54.1 on 22 December 2026.
 Install both packages in a consuming application:
 
 ```sh
-npm install @datamoc/mwg@^0.53.1 @datamoc/mwg-retro-audio
+npm install @datamoc/mwg@^0.54.1 @datamoc/mwg-retro-audio
 ```
 
-Development tests against the published `@datamoc/mwg` 0.53.1 package. MWG remains an optional
+Development tests against the published `@datamoc/mwg` 0.54.1 package. MWG remains an optional
 peer: the retro adapters import only its types, so standalone chip playback does not need the framework.
 
 ## Choose the playback path
